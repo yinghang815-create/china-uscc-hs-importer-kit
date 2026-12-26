@@ -59,3 +59,6 @@ console.log(validateUscc('91330702MA2E8N9X1A'));
 - [ChinaBrandPath Verified Distributor Services & Ground QC](https://chinabrandpath.com/for-distributors/)
 - [China Sourcing & Export Application Desk](https://chinabrandpath.com/sourcing-export/#application)
 - [IncoDesk Offline Customs Pre-Clearance & MCP Server](https://incodesk.com/)
+
+- [Free Commercial Invoice & Packing List Generator (PDF/Excel)](https://tools.chinabrandpath.com/commercial-invoice-packing-list-generator)
+- [Free LCL CBM Calculator & China Freight Quote Audit](https://tools.chinabrandpath.com/lcl-quote-audit)
